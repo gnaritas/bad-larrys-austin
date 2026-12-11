@@ -1,0 +1,101 @@
+/* Bad Larry's — party diner & variety bar, Austin TX. Template v2 hand-rolled. */
+:root{
+  --ink:#221510; --ink2:#3a2a20; --cream:#f7efe0; --cream2:#efe3cc;
+  --red:#c33a2b; --red2:#a02c20; --mustard:#e2a33c; --wood:#7c4a2d;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Avenir Next","Trebuchet MS","Segoe UI",Verdana,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55;font-size:17px}
+img{max-width:100%;height:auto}
+a{color:var(--red2)}
+.wrap{max-width:1060px;margin:0 auto;padding:0 18px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:var(--cream);padding:8px 14px;z-index:99}
+.skip:focus{left:8px}
+
+/* header */
+.top{background:var(--ink);color:var(--cream);border-bottom:4px solid var(--red)}
+.topwrap{display:flex;align-items:center;gap:18px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+.brand{color:var(--cream);text-decoration:none;font-weight:800;font-size:1.25rem;letter-spacing:.02em;white-space:nowrap}
+.brand .bm{display:inline-block;width:.9em;height:.9em;background:var(--red);border-radius:50% 50% 4px 4px;margin-right:.35em;vertical-align:-.08em}
+.brand em{font-style:normal;color:var(--mustard)}
+.nav{display:flex;gap:14px;flex-wrap:wrap;margin-left:auto}
+.nav a{color:var(--cream);text-decoration:none;font-weight:600;font-size:.95rem;padding:6px 2px;border-bottom:3px solid transparent}
+.nav a.on,.nav a:hover{border-bottom-color:var(--mustard)}
+.btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:6px;border:2px solid var(--red)}
+.btn:hover{background:var(--red2);border-color:var(--red2)}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:var(--cream)}
+.top .btn-ghost{color:var(--cream);border-color:var(--cream)}
+.top .btn-ghost:hover{background:var(--cream);color:var(--ink)}
+
+/* hero */
+.hero{background:linear-gradient(180deg,var(--cream) 0%,var(--cream2) 100%);border-bottom:3px solid var(--ink)}
+.herogrid{display:grid;grid-template-columns:1.35fr .65fr;gap:26px;align-items:center;padding-top:44px;padding-bottom:44px}
+.kicker{text-transform:uppercase;letter-spacing:.14em;font-weight:700;color:var(--red2);font-size:.8rem;margin-bottom:10px}
+h1{font-size:clamp(2rem,4.6vw,3.3rem);line-height:1.08;font-weight:800;letter-spacing:-.01em;margin-bottom:14px}
+.lede{font-size:1.08rem;max-width:56ch;margin-bottom:18px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.panelart{background:var(--wood);border-radius:12px;border:3px solid var(--ink);padding:18px;position:relative;overflow:hidden;min-height:230px;box-shadow:6px 6px 0 var(--ink)}
+.panelart::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(0,0,0,.14) 0 3px,transparent 3px 26px);pointer-events:none}
+.stools{position:absolute;left:0;right:0;bottom:12px;display:flex;justify-content:center;gap:14px}
+.stools i{width:26px;height:26px;background:var(--red);border-radius:50%;border:3px solid var(--ink);display:block}
+.burgerart{position:relative;z-index:2;display:block;margin:8px auto 46px;width:min(220px,80%)}
+.arcade{position:absolute;top:10px;right:12px;display:grid;grid-template-columns:repeat(3,10px);gap:4px;z-index:2}
+.arcade i{width:10px;height:10px;background:var(--mustard);border:2px solid var(--ink);display:block}
+.arcade i:nth-child(2),.arcade i:nth-child(5){background:var(--red)}
+
+/* stats strip */
+.strip{background:var(--ink);color:var(--cream)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding-top:18px;padding-bottom:18px;text-align:center}
+.stats b{display:block;font-size:1.5rem;color:var(--mustard)}
+.stats span{font-size:.85rem;opacity:.9}
+
+/* sections */
+.sect{padding:44px 0}
+.sect-alt{background:var(--cream2);border-top:3px solid var(--ink);border-bottom:3px solid var(--ink)}
+.sect h2{font-size:1.7rem;margin-bottom:16px;font-weight:800}
+.sect h3{font-size:1.12rem;margin-bottom:8px}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:#fffdf7;border:2px solid var(--ink);border-radius:10px;padding:18px;box-shadow:4px 4px 0 rgba(34,21,16,.18)}
+.card p{margin-bottom:10px}
+.more{font-weight:700;text-decoration:none}
+.more:hover{text-decoration:underline}
+.split{display:grid;grid-template-columns:1.2fr .8fr;gap:26px;align-items:start}
+.quote{border-left:6px solid var(--mustard);background:#fffdf7;padding:16px 18px;border-radius:0 10px 10px 0;margin:14px 0;font-style:italic}
+.quote cite{display:block;font-style:normal;font-size:.85rem;margin-top:8px;color:var(--ink2)}
+
+/* menu lists */
+.menucols{display:grid;grid-template-columns:1fr 1fr;gap:16px 26px}
+.mlist{background:#fffdf7;border:2px solid var(--ink);border-radius:10px;padding:18px}
+.mlist h3{border-bottom:2px solid var(--mustard);padding-bottom:6px;margin-bottom:10px}
+.mlist ul{list-style:none}
+.mlist li{padding:7px 0;border-bottom:1px dashed rgba(34,21,16,.25)}
+.mlist li:last-child{border-bottom:0}
+.mlist li b{display:block}
+.mlist li span{font-size:.92rem;color:var(--ink2)}
+.price{float:right;font-weight:800;color:var(--red2)}
+
+/* map + contact */
+.mapbox{border:3px solid var(--ink);border-radius:12px;overflow:hidden;box-shadow:6px 6px 0 rgba(34,21,16,.18)}
+.mapbox iframe{display:block;width:100%;height:340px;border:0}
+.cform{display:grid;gap:12px;max-width:520px}
+.cform label{font-weight:700;font-size:.9rem}
+.cform input,.cform textarea{width:100%;padding:10px;border:2px solid var(--ink);border-radius:6px;background:#fffdf7;font:inherit}
+.cform button{justify-self:start}
+.note{font-size:.9rem;color:var(--ink2)}
+
+/* footer */
+.foot{background:var(--ink);color:var(--cream);margin-top:30px;border-top:6px solid var(--red)}
+.footgrid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:22px;padding-top:30px;padding-bottom:18px}
+.footbrand{font-weight:800;font-size:1.15rem;margin-bottom:6px}
+.foothead{text-transform:uppercase;letter-spacing:.12em;font-size:.78rem;color:var(--mustard);font-weight:700;margin-bottom:6px}
+.foot a{color:var(--cream)}
+.footline{font-size:.92rem;margin-bottom:6px}
+.copy{border-top:1px solid rgba(247,239,224,.25);margin:0;padding-top:12px;padding-bottom:22px;opacity:.85;font-size:.85rem}
+
+@media(max-width:760px){
+  .herogrid,.split,.menucols,.footgrid{grid-template-columns:1fr}
+  .cards3{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr;gap:8px}
+  .nav{margin-left:0}
+}

@@ -1,0 +1,8 @@
+{
+  "name": "bad-larrys-austin-site",
+  "version": "1.0.0",
+  "description": "Bad Larry's — Austin TX (t_53989432) template-v2 static site + contact relay",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" }
+}
