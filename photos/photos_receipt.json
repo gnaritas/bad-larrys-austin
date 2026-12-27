@@ -1,13 +1,62 @@
 {
  "slug": "bad-larrys-austin",
- "biz": "Bad Larry's",
+ "biz": "Bad Larry's Party Diner",
  "detail_name": "Bad Larry's Party Diner",
  "matched_name": "Bad Larry's Party Diner",
- "matched_addr": "",
+ "matched_addr": "2027 E Cesar Chavez St, Austin, TX 78702",
  "fid": "0x8644b5006ece895b:0x584c9e8125e12abe",
  "source": "google-maps-listing",
- "harvested": "2026-12-10T22:22:01-0800",
- "count": 0,
- "photos": [],
- "photos_available_on_listing": 0
+ "harvested": "2026-12-27T13:13:53-0800",
+ "count": 6,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhMLyWFxSYwkL8ALfanwG1_1xK_DS5upswjN2FtlMv29r3WAtlyURxKD4r65okHh8Uq99D9AvZCrfvAPWOniW_HzUnAm7zXQM1cxXf1Top57BFoYoXoncrdoJgxxeOGDUY5fucq06Qsm4l2=w900-h675-p-k-no",
+   "bytes": 149820,
+   "w": 900,
+   "h": 675,
+   "sha256": "bfdf3093552f9354"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhG8EAVwIz-kQ5t18XIUKwzBJt0jIaFBo5JzxXrWqvhlW283BV3B1LWqki85c7P9gmg9t03jmiJUsgGyo8WgayzKzdTi5wcruQA3WJ_qYp5braXBvgOtYBCuXu-T7kGclLA0bEixtszdZQ=w900-h675-p-k-no",
+   "bytes": 184530,
+   "w": 900,
+   "h": 675,
+   "sha256": "072284a307324dd7"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh3plHwomAGpGNh9kWVrNT1JtdNY6LR9W3Epf2a_bHIsD9LBHJr74O0lahEgpIZiYbxsbqe8bu4Da08ZGUVaHxkUDi3KZFRnCnFDzLSdUdaLQf3kn7RhwCJsGzl5YrQV7ss093QEGraQeP1=w900-h675-p-k-no",
+   "bytes": 87562,
+   "w": 900,
+   "h": 675,
+   "sha256": "79ba6f3c456ddcf6"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjAKbBrv-5peBgUeSkVsjY2VsLmojMAhRNAeuW_tqNP4mGUxdCq22OAsADSoMYCORa7gn_1c022By9wg1PSLn5brtEZMUe2U8yuMY1PDhQKDLyNj5F-dAL612stWjMlSKOpIHcX-gIJQPmC=w900-h675-p-k-no",
+   "bytes": 83577,
+   "w": 900,
+   "h": 675,
+   "sha256": "4878aee7bc7d0c52"
+  },
+  {
+   "file": "photo-5.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj6WvkdRnzsJtDFMpLxsUbY6IhNL1iVY--D7UgmslmP4oZ7ieG0yJLjl1Q2EWm0nh-oRzPozi52zSKJkPMRqUwt2h6jNvoekb0vuwUoAxdE1LXqCUEoVYxVcUXHl2Ll0n0bMzAj2FPKs6d9=w900-h675-p-k-no",
+   "bytes": 187309,
+   "w": 900,
+   "h": 675,
+   "sha256": "028d3f3903af87b6"
+  },
+  {
+   "file": "photo-6.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgUQurSLLHqi1vpc6VYRVwr68ckYzZ6ozisqeIewUCKevXY9utFH3e9sunc4lOUMWVlzet5Bki630bCiWEZoLbRQ-ws4ERfz-hFAtfgvCNYRCPohQxLQh3y1h5V0i_wOtkS4iguSZWPSLAy=w900-h675-p-k-no",
+   "bytes": 83822,
+   "w": 900,
+   "h": 675,
+   "sha256": "da3c3de2ad1063a4"
+  }
+ ],
+ "photos_available_on_listing": 10
 }
